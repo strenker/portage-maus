@@ -40,12 +40,12 @@ COMMON_DEPEND="
 	>=kde-frameworks/kservice-${KFMIN}:6
 	>=kde-frameworks/ksvg-${KFMIN}:6
 	>=kde-frameworks/kwindowsystem-${KFMIN}:6
-	>=kde-plasma/kwayland-6.7.6:6
-	>=kde-plasma/libkscreen-6.7.6:6=
-	>=kde-plasma/libplasma-6.7.6:6=
-	>=kde-plasma/plasma-activities-6.7.6:6=
-	>=kde-plasma/plasma-activities-stats-6.7.6:6
-	>=kde-plasma/plasma-workspace-6.7.6:6
+	<=kde-plasma/kwayland-${PV}:6
+	<=kde-plasma/libkscreen-${PV}:6=
+	<=kde-plasma/libplasma-${PV}:6=
+	<=kde-plasma/plasma-activities-${PV}:6=
+	<=kde-plasma/plasma-activities-stats-${PV}:6
+	<=kde-plasma/plasma-workspace-${PV}:6
 	media-libs/libsdl3
 "
 DEPEND="${COMMON_DEPEND}
@@ -55,11 +55,11 @@ RDEPEND="${COMMON_DEPEND}
 	>=dev-qt/qtsvg-${QTMIN}:6
 	>=dev-qt/qtvirtualkeyboard-${QTMIN}:6
 	kde-misc/kdeconnect:6
-	>=kde-plasma/kwin-6.7.6:6
-	>=kde-plasma/milou-6.7.6:6
-	>=kde-plasma/plasma-nano-6.7.6:6
-	>=kde-plasma/plasma-nm-6.7.6:6
-	>=kde-plasma/plasma-pa-6.7.6:6
+	<=kde-plasma/kwin-${PV}:6
+	<=kde-plasma/milou-${PV}:6
+	<=kde-plasma/plasma-nano-${PV}:6
+	<=kde-plasma/plasma-nm-${PV}:6
+	<=kde-plasma/plasma-pa-${PV}:6
 "
 BDEPEND="
 	>=dev-qt/qtbase-${QTMIN}:6[wayland]

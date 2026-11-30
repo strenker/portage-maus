@@ -5,7 +5,6 @@ EAPI=8
 
 KFMIN=6.26.0
 QTMIN=6.11.2
-KDE_CATV=${PV}
 inherit ecm plasma.kde.org xdg
 
 DESCRIPTION="Plasma shell for TVs"
